@@ -1,0 +1,29 @@
+{
+  "upload_type": "publication",
+  "publication_type": "other",
+  "title": "Does the sign of Born's reciprocity constant matter? An introduction to The sign of Born's reciprocity constant and the Howe dual of the Lorentz group",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>An introduction, without equations, to a research paper on the sign of Born's reciprocity constant. The paper reads Born's constant as the determinant of one matrix in the Howe dual pair of the Lorentz group, and sorts the symmetry algebra by the sign of that determinant. The paper has the proofs; this note has the idea, and it says which claims are derived, which are only computed, and which are known from earlier work.</p>",
+  "keywords": [
+    "Born reciprocity",
+    "Lorentz group",
+    "Howe duality",
+    "Cayley-Klein geometry"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24618048",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}

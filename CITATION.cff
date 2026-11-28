@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Does the sign of Born's reciprocity constant matter? An introduction to The sign of Born's reciprocity constant and the Howe dual of the Lorentz group"
+type: generic
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+version: "1.0"
+date-released: "2026-11-27"
+repository-code: "https://github.com/mik-tf/born-reciprocity-sign-intro"
+license: CC-BY-4.0
+keywords:
+  - Born reciprocity
+  - Lorentz group
+  - Howe duality
+  - Cayley-Klein geometry
+references:
+  - type: article
+    title: "The sign of Born's reciprocity constant and the Howe dual of the Lorentz group"
+    authors:
+      - family-names: Perreault
+        given-names: Michaël
+    doi: "10.5281/zenodo.24618048"
+    year: 2026
