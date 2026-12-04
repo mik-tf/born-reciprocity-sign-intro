@@ -12,4 +12,4 @@ DOI: [10.5281/zenodo.24619303](https://doi.org/10.5281/zenodo.24619303)
 
 ## Cite as
 
-Perreault, M. Does the sign of Born's reciprocity constant matter? An introduction to The sign of Born's reciprocity constant and the Howe dual of the Lorentz group, version 1.0.1. https://github.com/mik-tf/born-reciprocity-sign-intro (DOI: [10.5281/zenodo.24619303](https://doi.org/10.5281/zenodo.24619303)). See [CITATION.cff](CITATION.cff).
+Perreault, M. Does the sign of Born's reciprocity constant matter? An introduction to The sign of Born's reciprocity constant and the Howe dual of the Lorentz group, version 1.0.2. https://github.com/mik-tf/born-reciprocity-sign-intro (DOI: [10.5281/zenodo.24619303](https://doi.org/10.5281/zenodo.24619303)). See [CITATION.cff](CITATION.cff).

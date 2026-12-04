@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>An introduction, without equations, to a research paper on the sign of Born's reciprocity constant. The paper reads Born's constant as the determinant of one matrix in the Howe dual pair of the Lorentz group, and sorts the symmetry algebra by the sign of that determinant. The paper has the proofs; this note has the idea, and it says which claims are derived, which are only computed, and which are known from earlier work.</p>",
+  "description": "<p>An introduction, no equations needed, to a paper that reads Born's reciprocity constant as the determinant of one matrix and sorts the symmetry algebra by the sign of that determinant. This version is a correction: what is new is tied to named searches, the zero case is known as a limit, a standard fact is no longer presented as new, and the energy rule leaves out two cases; no result changes.</p>",
   "keywords": [
     "Born reciprocity",
     "Lorentz group",
@@ -17,7 +17,7 @@
     "Cayley-Klein geometry"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24618048",
