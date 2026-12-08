@@ -8,9 +8,9 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 abstract: "An introduction, no equations needed, to a paper that reads Born's reciprocity constant as the determinant of one matrix and sorts the symmetry algebra by the sign of that determinant. This version is a correction: what is new is tied to named searches, the zero case is known as a limit, a standard fact is no longer presented as new, and the energy rule leaves out two cases; no result changes."
-version: "1.0.2"
+version: "1.0.3"
 doi: "10.5281/zenodo.24619303"
-date-released: "2026-12-04"
+date-released: "2026-12-08"
 repository-code: "https://github.com/mik-tf/born-reciprocity-sign-intro"
 license: CC-BY-4.0
 keywords:

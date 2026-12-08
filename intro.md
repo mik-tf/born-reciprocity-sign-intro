@@ -2,7 +2,7 @@
 title: 'Does the sign of Born''s reciprocity constant matter? `\\[1.2ex]\large\itshape`{=latex} An introduction to The sign of Born''s reciprocity constant and the Howe dual of the Lorentz group'
 description: "An introduction, no equations needed, to a paper that reads Born's reciprocity constant as the determinant of one matrix and sorts the symmetry algebra by the sign of that determinant. This version is a correction: what is new is tied to named searches, the zero case is known as a limit, a standard fact is no longer presented as new, and the energy rule leaves out two cases; no result changes."
 author: "Michaël Perreault"
-date: "2026-12-04"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -17,10 +17,6 @@ DOI of this text: [doi:10.5281/zenodo.24619303](https://doi.org/10.5281/zenodo.2
 This is an introductory text to the research paper *The sign of Born's reciprocity constant and the Howe dual of the Lorentz group* [Per26], by the same author. The paper has the proofs. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are derived, which are only computed, and which are known from earlier work.
 
 One caution comes first. **The mathematics here is classical.** Every tool is classical, and most are decades old. What we offer as new, judged by our searches of arXiv and INSPIRE to 28 November 2026 (the paper gives their number and start dates), is a narrow thing: placing Born's constant as the determinant of one matrix in a known dual pair, which is also the norm of Born's unit in the complex, dual or split-complex numbers, and sorting the symmetry algebra by the sign of that determinant, plus a short list of consequences. Kisil has the link between those three number systems and the three kinds of $2\times2$ matrix [Kis13], though not Born's constant. Even the matrix is not wholly new: two-time physics (Bars and co-workers) already uses a Born-type matrix of this kind [BDA98], and Low's symmetry group of Born's reciprocity is the overlap of the symplectic and orthogonal groups of phase space, with Born's invariant as its central circle [Low97, Low06]. The three kinds of energy described below are not new: Born's operator turns out to be the generator studied by de Alfaro, Fubini and Furlan in 1976 [DFF76], and their results carry over. A damped oscillator gives an example of all three signs. Bateman's pair of damped and amplified oscillators has an operator of Born's form inside it, with a constant in the place of $1/b^2$, and the sign of that constant separates its underdamped, critical and overdamped regimes. Beau found that split without Born's constant [Bea26], and Blasone and Jizba had already separated the damping from the oscillation in the underdamped case [BJ04]. Some of those consequences hold only inside stated assumptions, and the text says where.
-
-# Correction (v1.0.2) {#correction}
-
-Version 1.0.1 judged what is new by what we knew and had read. This version names the searches instead (arXiv and INSPIRE, to 28 November 2026), and limits to those searches the sentences that spoke of everyone who has worked with $b$. Version 1.0.1 also said that no paper asks what happens when $1/b^2$ is zero. That was wrong: zero appears in earlier work as a limit, with $b$ sent to infinity, and this version says so. It also follows the paper's version 1.0.2. The lack of a lowest state that looks the same to every moving observer, in the four-dimensional model, is no longer presented as new: it is a case of a standard fact. The statement about the textbook positive-energy rule now says that it leaves out two special cases, which the paper names. The Use of AI line now covers December as well. No result of the paper changes, and nothing else in the text changed.
 
 # Three constants, and a fourth
 
@@ -126,7 +122,6 @@ DOI: [doi:10.5281/zenodo.24618048](https://doi.org/10.5281/zenodo.24618048)
 
 [GJML07] J. Govaerts, P. D. Jarvis, S. O. Morgan and S. G. Low, *World-line quantisation of a reciprocally invariant system*, 2007, [arXiv:0706.3736](https://arxiv.org/abs/0706.3736).
 
-
 [HS99] F. J. Herranz and M. Santander, *The families of orthogonal, unitary and quaternionic unitary Cayley-Klein algebras and their central extensions*, 1999, [arXiv:math-ph/9907021](https://arxiv.org/abs/math-ph/9907021).
 
 [Kis13] V. V. Kisil, *Induced representations and hypercomplex numbers*, Adv. Appl. Clifford Algebras 23 (2013) 417-440, [doi:10.1007/s00006-012-0373-1](https://doi.org/10.1007/s00006-012-0373-1), [arXiv:0909.4464](https://arxiv.org/abs/0909.4464).
@@ -147,6 +142,6 @@ DOI: [doi:10.5281/zenodo.24618048](https://doi.org/10.5281/zenodo.24618048)
 
 [Yag79] I. M. Yaglom, *A Simple Non-Euclidean Geometry and Its Physical Basis*, Springer, 1979, [doi:10.1007/978-1-4612-6135-3](https://doi.org/10.1007/978-1-4612-6135-3).
 
-```{=latex}
-\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<15\baselineskip\ifdim\pagetotal>0pt\newpage\fi\fi
-```
+# Correction (v1.0.2) {#correction}
+
+Version 1.0.1 judged what is new by what we knew and had read. This version names the searches instead (arXiv and INSPIRE, to 28 November 2026), and limits to those searches the sentences that spoke of everyone who has worked with $b$. Version 1.0.1 also said that no paper asks what happens when $1/b^2$ is zero. That was wrong: zero appears in earlier work as a limit, with $b$ sent to infinity, and this version says so. It also follows the paper's version 1.0.2. The lack of a lowest state that looks the same to every moving observer, in the four-dimensional model, is no longer presented as new: it is a case of a standard fact. The statement about the textbook positive-energy rule now says that it leaves out two special cases, which the paper names. The Use of AI line now covers December as well. No result of the paper changes, and nothing else in the text changed.
